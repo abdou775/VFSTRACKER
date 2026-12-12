@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Trigger & Hunter Bridge",
+  "version": "3.2.2",
+  "description": "Hunter & Trigger with OOPS retry and SATIM alert",
+  "permissions": [
+    "storage",
+    "tabs",
+    "alarms",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "https://visa.vfsglobal.com/dza/en/ita/*",
+    "https://payments.vfsglobal.dz/PG-Component/Payment/PayRequest*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://visa.vfsglobal.com/dza/en/ita/*"
+      ],
+      "js": [
+        "status.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://payments.vfsglobal.dz/PG-Component/Payment/PayRequest*"
+      ],
+      "js": [
+        "oops.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
