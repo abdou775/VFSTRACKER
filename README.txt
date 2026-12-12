@@ -36,3 +36,5 @@ When upgrading, close the prior launcher and retain payments.sqlite, schedules.j
 3.2.2: Profiles shows original Killer errors as selectable plain text (scroll for long messages). Double-click Killer error in Table to open and copy the full message. Logs shows changes with the profile name. Last errors survive a temporarily unavailable panel. Get available slots clears the current error. Unknown last entries are displayed as Killer messages. Messages can contain personal information. Keep logs private.
 
 3.2.2: Install the bridge from this extension folder, disable the previous bridge and reload the VFS dashboard. Logs displays the active reader version and detection method. If the profile shows Killer: Alt + click, hold Alt and left-click inside the read-only Killer log. A green outline confirms selection. Binding lasts until the page reloads or the box is replaced. Select only the Killer log, never an unrelated field. The launcher receives the original error block or the latest message, which may contain personal information.
+
+
